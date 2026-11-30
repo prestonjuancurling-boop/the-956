@@ -23,12 +23,12 @@
       "places_query": "La Reynera Bakery Express Pharr TX",
       "photo": "la-reynera-bakery-express.jpg",
       "rank": 1,
-      "mentions": 101,
+      "mentions": 856,
       "reddit_mentions": null,
-      "review_delta": 0,
-      "rating": 4.2,
+      "review_delta": 499,
+      "rating": 4.4,
       "moved": 0,
-      "streak_weeks": 4
+      "streak_weeks": 5
     },
     {
       "name": "La Mexicana Bakery",
@@ -43,11 +43,11 @@
       "places_query": "La Mexicana Bakery Edinburg TX",
       "photo": "la-mexicana-bakery.jpg",
       "rank": 2,
-      "mentions": 6,
+      "mentions": 5,
       "reddit_mentions": null,
-      "review_delta": 2,
+      "review_delta": 1,
       "rating": 4.7,
-      "moved": 1
+      "moved": 0
     },
     {
       "name": "Ayala's Bakery",
@@ -62,30 +62,30 @@
       "places_query": "Ayala's Bakery Brownsville TX",
       "photo": "ayala-s-bakery.jpg",
       "rank": 3,
-      "mentions": 4,
+      "mentions": 5,
       "reddit_mentions": null,
       "review_delta": 2,
       "rating": 4.6,
-      "moved": 1
+      "moved": 0
     },
     {
-      "name": "El Fenix Bakery",
+      "name": "La Especial Bakery",
       "aliases": [
-        "el fenix bakery",
-        "el fenix"
+        "la especial bakery",
+        "la especial"
       ],
-      "city": "Edinburg",
-      "display_city": "Edinburg",
-      "known_for": "Baking since 1947 — the glazed donuts and conchas Valley regulars drive hours for",
-      "known_for_es": "Horneando desde 1947 — las donas glaseadas y conchas por las que la gente maneja horas",
-      "places_query": "El Fenix Bakery Edinburg TX",
-      "photo": "el-fenix-bakery.jpg",
+      "city": "McAllen",
+      "display_city": "McAllen",
+      "known_for": "The neighborhood panadería with soft conchas, fruit empanadas, and nostalgic marranitos",
+      "known_for_es": "La panadería del barrio con conchas suaves, empanadas de fruta y marranitos nostálgicos",
+      "places_query": "La Especial Bakery McAllen TX",
+      "photo": "la-especial-bakery.jpg",
       "rank": 4,
-      "mentions": 2,
+      "mentions": 3,
       "reddit_mentions": null,
-      "review_delta": 0,
-      "rating": 4.7,
-      "moved": -2
+      "review_delta": 2,
+      "rating": 4.8,
+      "moved": 2
     },
     {
       "name": "Paris Bakery",
@@ -106,23 +106,23 @@
       "moved": 0
     },
     {
-      "name": "La Especial Bakery",
+      "name": "El Fenix Bakery",
       "aliases": [
-        "la especial bakery",
-        "la especial"
+        "el fenix bakery",
+        "el fenix"
       ],
-      "city": "McAllen",
-      "display_city": "McAllen",
-      "known_for": "The neighborhood panadería with soft conchas, fruit empanadas, and nostalgic marranitos",
-      "known_for_es": "La panadería del barrio con conchas suaves, empanadas de fruta y marranitos nostálgicos",
-      "places_query": "La Especial Bakery McAllen TX",
-      "photo": "la-especial-bakery.jpg",
+      "city": "Edinburg",
+      "display_city": "Edinburg",
+      "known_for": "Baking since 1947 — the glazed donuts and conchas Valley regulars drive hours for",
+      "known_for_es": "Horneando desde 1947 — las donas glaseadas y conchas por las que la gente maneja horas",
+      "places_query": "El Fenix Bakery Edinburg TX",
+      "photo": "el-fenix-bakery.jpg",
       "rank": 6,
-      "mentions": 0,
+      "mentions": 1,
       "reddit_mentions": null,
       "review_delta": 0,
-      "rating": 4.8,
-      "moved": 0
+      "rating": 4.7,
+      "moved": -2
     }
   ]
 }
