@@ -6,19 +6,21 @@
   "spots": [
     {
       "rank": 1,
-      "name": "Angel's Kitchen",
-      "city": "Mission",
-      "known_for": "Mission's Mexican kitchen with fresh tortillas made in front of you",
-      "known_for_es": "La cocina mexicana de Mission — tortillas frescas hechas frente a ti",
-      "mentions": 58,
+      "name": "Zaya",
+      "city": "McAllen",
+      "known_for": "The new see-and-be-seen spot — dressed-up plates and a lively room",
+      "known_for_es": "El nuevo lugar para ver y ser visto — platillos elegantes y un ambiente animado",
+      "mentions": 65,
       "reddit_mentions": null,
-      "review_delta": 5,
-      "rating": 4.7,
+      "review_delta": 21,
+      "rating": 4.8,
       "trend": "steady",
-      "moved": 0,
-      "badges": [],
-      "streak_weeks": 2,
-      "photo": "angel-s-kitchen.jpg"
+      "moved": null,
+      "badges": [
+        "new_entry"
+      ],
+      "streak_weeks": 1,
+      "photo": "zaya.jpg"
     },
     {
       "rank": 2,
@@ -26,9 +28,9 @@
       "city": "Brownsville",
       "known_for": "Seafood and grill plates earning Brownsville's buzz",
       "known_for_es": "Mariscos y parrilla que traen a Brownsville hablando",
-      "mentions": 27,
+      "mentions": 64,
       "reddit_mentions": null,
-      "review_delta": 3,
+      "review_delta": 22,
       "rating": 4.5,
       "trend": "steady",
       "moved": 0,
@@ -37,66 +39,68 @@
     },
     {
       "rank": 3,
-      "name": "AMBRA",
-      "city": "McAllen",
-      "known_for": "The globally inspired steakhouse everyone waited for — 4.8 stars out of the gate",
-      "known_for_es": "El steakhouse de inspiración global que todos esperaban — 4.8 estrellas desde el arranque",
-      "mentions": 16,
-      "reddit_mentions": null,
-      "review_delta": 15,
-      "rating": 4.8,
-      "trend": "steady",
-      "moved": null,
-      "badges": [
-        "new_entry"
-      ],
-      "photo": "ambra.jpg"
-    },
-    {
-      "rank": 4,
-      "name": "5x5 Brewing Co.",
-      "city": "Mission",
-      "known_for": "The Valley's veteran-owned brewery — craft beer and a packed taproom",
-      "known_for_es": "La cervecería del Valle fundada por veteranos — cerveza artesanal y taproom lleno",
-      "mentions": 15,
-      "reddit_mentions": null,
-      "review_delta": null,
-      "rating": null,
-      "trend": "down",
-      "moved": -1,
-      "badges": [],
-      "photo": "5x5-brewing-co.jpg"
-    },
-    {
-      "rank": 5,
       "name": "Moūsai",
       "city": "McAllen",
       "known_for": "Sleek new sushi bar bringing fresh rolls and nigiri to McAllen",
       "known_for_es": "El nuevo sushi bar elegante que trae rollos frescos y nigiri a McAllen",
-      "mentions": 13,
+      "mentions": 59,
       "reddit_mentions": null,
-      "review_delta": 6,
+      "review_delta": 42,
+      "rating": 4.8,
+      "trend": "up",
+      "moved": 2,
+      "badges": [
+        "biggest_mover"
+      ],
+      "photo": "mo-sai.jpg"
+    },
+    {
+      "rank": 4,
+      "name": "Brasas",
+      "city": "McAllen",
+      "known_for": "Peruvian rotisserie chicken, lomo saltado and aji verde on everything",
+      "known_for_es": "Pollo a la brasa peruano, lomo saltado y ají verde en todo",
+      "mentions": 38,
+      "reddit_mentions": null,
+      "review_delta": 10,
       "rating": 4.8,
       "trend": "steady",
       "moved": null,
       "badges": [
         "new_entry"
       ],
-      "photo": "mo-sai.jpg"
+      "photo": "brasas.jpg"
+    },
+    {
+      "rank": 5,
+      "name": "Taqueria Sheko's",
+      "city": "Brownsville",
+      "known_for": "Suadero and molleja tacos that Brownsville swears by",
+      "known_for_es": "Tacos de suadero y molleja que Brownsville defiende con todo",
+      "mentions": 36,
+      "reddit_mentions": null,
+      "review_delta": 7,
+      "rating": 4.4,
+      "trend": "steady",
+      "moved": null,
+      "badges": [
+        "new_entry"
+      ],
+      "photo": "taqueria-sheko-s.jpg"
     }
   ],
   "bubble": [
     {
-      "name": "Zaya",
-      "city": "McAllen"
-    },
-    {
-      "name": "Taqueria Sheko's",
-      "city": "Brownsville"
-    },
-    {
       "name": "El Jardin",
       "city": "Edinburg"
+    },
+    {
+      "name": "Angel's Kitchen",
+      "city": "Mission"
+    },
+    {
+      "name": "AMBRA",
+      "city": "McAllen"
     }
   ]
 }
