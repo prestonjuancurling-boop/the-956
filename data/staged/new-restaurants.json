@@ -1,90 +1,72 @@
 {
-  "section_note": "New eats around el Valle! From tacos in Harlingen to a Greek spot making its RGV debut in Brownsville, here's what's cooking.",
-  "section_note_es": "¡Nueva comida por todo el Valle! Desde tacos en Harlingen hasta un lugar griego que llega por primera vez al RGV en Brownsville, mira qué se está cocinando.",
+  "section_note": "New eats around el Valle! A bakery-coffee spot in McAllen, a full food hall in Edinburg, frozen custard on North 10th, and a cocktail lounge on the way for 2027.",
+  "section_note_es": "¡Nueva comida por todo el Valle! Una panadería-café en McAllen, un food hall completo en Edinburg, frozen custard en North 10th, y un cocktail lounge en camino para 2027.",
   "restaurants": [
     {
-      "name": "Taquero Mucho",
-      "city": "Harlingen",
-      "cuisine": "Mexican / Tacos",
-      "cuisine_es": "Mexicana / Tacos",
+      "name": "Something Beautiful",
+      "city": "McAllen",
+      "cuisine": "Bakery / Coffee",
+      "cuisine_es": "Panadería / Café",
       "status": "Now open",
       "status_es": "Ya abrió",
-      "blurb": "This taco favorite opened its Harlingen location on Aug. 12 at 99 Bass Pro Dr., bringing its loaded tacos and salsas to the eastern Valley.",
-      "blurb_es": "Esta taquería favorita abrió su local en Harlingen el 12 de agosto en 99 Bass Pro Dr., trayendo sus tacos bien cargados y salsas al lado este del Valle.",
+      "emoji": "☕",
+      "blurb": "McAllen's newest bakery and coffee shop — \"Bakery, Coffee, Common\" — opened Dec. 20 at The House on Tamarack, 1100 W. Tamarack Ave., with sourdough cinnamon rolls and housemade syrups.",
+      "blurb_es": "La panadería y café más nueva de McAllen — \"Bakery, Coffee, Common\" — abrió el 20 de diciembre en The House on Tamarack, 1100 W. Tamarack Ave., con roles de canela de masa madre y jarabes caseros."
+    },
+    {
+      "name": "Las Almas Food Hall",
+      "city": "Edinburg",
+      "cuisine": "Food Hall",
+      "cuisine_es": "Food Hall",
+      "status": "Now open",
+      "status_es": "Ya abrió",
+      "emoji": "🍽️",
+      "blurb": "Downtown Edinburg's food hall opened Dec. 1 at 225 E. Cano St. — local vendors like Tacos La Estrella and Midtown Ceviche, a coffee spot, a full-service bar, and UTRGV student art on the walls.",
+      "blurb_es": "El food hall del centro de Edinburg abrió el 1 de diciembre en 225 E. Cano St. — vendedores locales como Tacos La Estrella y Midtown Ceviche, café, barra completa y arte de estudiantes de UTRGV en las paredes."
+    },
+    {
+      "name": "Andy's Frozen Custard",
+      "city": "McAllen",
+      "cuisine": "Frozen Custard",
+      "cuisine_es": "Frozen Custard",
+      "status": "Now open",
+      "status_es": "Ya abrió",
+      "emoji": "🍦",
+      "blurb": "Andy's first Rio Grande Valley location opened Dec. 9 at 7713 N. 10th St. — custard made fresh every hour, drive-thru and patio. Grand opening Jan. 7 with two Valley-exclusive treats.",
+      "blurb_es": "La primera ubicación de Andy's en el Valle abrió el 9 de diciembre en 7713 N. 10th St. — custard fresco cada hora, drive-thru y patio. Gran inauguración el 7 de enero con dos sabores exclusivos del Valle."
+    },
+    {
+      "name": "Edith's Mexican Buffet",
+      "city": "McAllen",
+      "cuisine": "Mexican Buffet",
+      "cuisine_es": "Buffet Mexicano",
+      "status": "Now open",
+      "status_es": "Ya abrió",
       "emoji": "🌮",
-      "photo": "taquero-mucho.jpg"
+      "blurb": "A Valley favorite is back: Edith's reopened its McAllen location on Black Friday, Nov. 27, at 4809 W. Expressway 83. Come hungry.",
+      "blurb_es": "Un favorito del Valle está de vuelta: Edith's reabrió su local en McAllen el Black Friday, 27 de noviembre, en 4809 W. Expressway 83. Ven con hambre."
     },
     {
-      "name": "Lin's Grand Buffet",
-      "city": "McAllen",
-      "cuisine": "Chinese Buffet",
-      "cuisine_es": "Buffet Chino",
+      "name": "Layne's Chicken Fingers",
+      "city": "Brownsville",
+      "cuisine": "Chicken Fingers",
+      "cuisine_es": "Chicken Fingers",
       "status": "Now open",
       "status_es": "Ya abrió",
-      "blurb": "McAllen's second Lin's Grand Buffet opened Aug. 28 at 4201 W. Expressway 83 with a ribbon cutting and lion dance — and nearly 100 new jobs for the Valley.",
-      "blurb_es": "El segundo Lin's Grand Buffet de McAllen abrió el 28 de agosto en 4201 W. Expressway 83 con corte de listón y danza del león — y casi 100 nuevos empleos para el Valle.",
-      "emoji": "🥡",
-      "photo": "lin-s-grand-buffet.jpg"
-    },
-    {
-      "name": "Hawaiian Bros",
-      "city": "McAllen",
-      "cuisine": "Hawaiian",
-      "cuisine_es": "Hawaiana",
-      "status": "Coming soon",
-      "status_es": "Próximamente",
-      "blurb": "The Hawaiian plate-lunch chain is opening its first-ever Rio Grande Valley location at 1100 Trenton Rd., bringing huli huli chicken and macaroni salad plates to McAllen.",
-      "blurb_es": "La cadena de plate lunch hawaiano abre su primera ubicación en el Valle del Río Grande en 1100 Trenton Rd., trayendo pollo huli huli y ensalada de macarrones a McAllen.",
-      "emoji": "🌺",
-      "photo": "hawaiian-bros.jpg"
-    },
-    {
-      "name": "Wing Snob",
-      "city": "McAllen",
-      "cuisine": "Wings / American",
-      "cuisine_es": "Alitas / Americana",
-      "status": "Opening soon",
-      "status_es": "Abre pronto",
-      "blurb": "A new wing spot is coming to McAllen's Central Marketplace, with a build-out underway and an opening targeted for around November.",
-      "blurb_es": "Un nuevo lugar de alitas viene a Central Marketplace en McAllen, ya están remodelando el local y esperan abrir como en noviembre.",
       "emoji": "🍗",
-      "photo": "wing-snob.jpg"
+      "blurb": "Layne's first Valley location opened Nov. 14 at 1655 E. Ruben M. Torres Blvd. in Brownsville — hand-breaded tenders and Texas toast sandwiches, with 11 more Valley locations planned.",
+      "blurb_es": "La primera ubicación de Layne's en el Valle abrió el 14 de noviembre en 1655 E. Ruben M. Torres Blvd. en Brownsville — tenders empanizados a mano y sándwiches en Texas toast, con 11 locales más planeados en el Valle."
     },
     {
-      "name": "The Great Greek Mediterranean Grill",
-      "city": "Brownsville",
-      "cuisine": "Greek / Mediterranean",
-      "cuisine_es": "Griega / Mediterránea",
-      "status": "Opening soon",
-      "status_es": "Abre pronto",
-      "blurb": "The Valley's first-ever Great Greek Mediterranean Grill is set to open in Brownsville, bringing gyros, kebabs and Greek classics to the RGV for the first time.",
-      "blurb_es": "El primer Great Greek Mediterranean Grill de todo el Valle va a abrir en Brownsville, trayendo gyros, kebabs y platillos griegos al RGV por primera vez.",
-      "emoji": "🥙",
-      "photo": "the-great-greek-mediterranean-grill.jpg"
-    },
-    {
-      "name": "HTeaO",
-      "city": "Brownsville",
-      "cuisine": "Tea Bar / Drinks",
-      "cuisine_es": "Bar de Té / Bebidas",
-      "status": "Opening soon",
-      "status_es": "Abre pronto",
-      "blurb": "The popular Texas tea chain just broke ground on its first South Texas location at 205 Rocky Road, with an opening eyed for early 2027.",
-      "blurb_es": "La popular cadena tejana de tés acaba de empezar la construcción de su primer local en el sur de Texas, en 205 Rocky Road, con apertura pensada para principios del 2027.",
-      "emoji": "🧋",
-      "photo": "hteao.jpg"
-    },
-    {
-      "name": "Zaxby's",
-      "city": "Harlingen",
-      "cuisine": "Chicken / American",
-      "cuisine_es": "Pollo / Americana",
-      "status": "Opening soon",
-      "status_es": "Abre pronto",
-      "blurb": "The Georgia chicken chain is breaking ground on a second Valley location — a 1,948-sq.-ft. restaurant at 4707 S. Expressway 77/83 — following its first RGV spot in McAllen. Completion is targeted for January 2027.",
-      "blurb_es": "La cadena de pollo de Georgia ya está construyendo su segunda ubicación en el Valle — un restaurante de 1,948 pies cuadrados en el 4707 S. Expressway 77/83 — tras abrir su primer local del RGV en McAllen. Esperan terminar en enero del 2027.",
-      "emoji": "🐔",
-      "photo": "zaxbys.jpg"
+      "name": "Good Company",
+      "city": "Edinburg",
+      "cuisine": "Restaurant / Cocktail Lounge",
+      "cuisine_es": "Restaurante / Cocktail Lounge",
+      "status": "Coming Feb 2027",
+      "status_es": "Llega en feb 2027",
+      "emoji": "🍸",
+      "blurb": "Announced Dec. 21 for Midtown Edinburg: a family-friendly lunch-and-dinner spot at 314 W. McIntyre St. that turns into a cocktail lounge at night, with locally sourced ingredients when possible.",
+      "blurb_es": "Anunciado el 21 de diciembre para Midtown Edinburg: un lugar familiar de comida y cena en 314 W. McIntyre St. que en la noche se convierte en cocktail lounge, con ingredientes locales cuando se pueda."
     }
   ]
 }
