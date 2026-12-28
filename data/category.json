@@ -23,12 +23,12 @@
       "places_query": "La Reynera Bakery Express Pharr TX",
       "photo": "la-reynera-bakery-express.jpg",
       "rank": 1,
-      "mentions": 214,
+      "mentions": 884,
       "reddit_mentions": null,
-      "review_delta": 0,
-      "rating": 4.3,
+      "review_delta": 499,
+      "rating": 4.4,
       "moved": 0,
-      "streak_weeks": 6
+      "streak_weeks": 7
     },
     {
       "name": "El Fenix Bakery",
@@ -43,30 +43,11 @@
       "places_query": "El Fenix Bakery Edinburg TX",
       "photo": "el-fenix-bakery.jpg",
       "rank": 2,
-      "mentions": 7,
+      "mentions": 3,
       "reddit_mentions": null,
-      "review_delta": 4,
+      "review_delta": 0,
       "rating": 4.7,
-      "moved": 4
-    },
-    {
-      "name": "La Especial Bakery",
-      "aliases": [
-        "la especial bakery",
-        "la especial"
-      ],
-      "city": "McAllen",
-      "display_city": "McAllen",
-      "known_for": "The neighborhood panadería with soft conchas, fruit empanadas, and nostalgic marranitos",
-      "known_for_es": "La panadería del barrio con conchas suaves, empanadas de fruta y marranitos nostálgicos",
-      "places_query": "La Especial Bakery McAllen TX",
-      "photo": "la-especial-bakery.jpg",
-      "rank": 3,
-      "mentions": 4,
-      "reddit_mentions": null,
-      "review_delta": 2,
-      "rating": 4.8,
-      "moved": 1
+      "moved": 0
     },
     {
       "name": "Ayala's Bakery",
@@ -80,11 +61,30 @@
       "known_for_es": "La panadería de cabecera de Brownsville — pan fresco, personal amable y vitrina impecable",
       "places_query": "Ayala's Bakery Brownsville TX",
       "photo": "ayala-s-bakery.jpg",
-      "rank": 4,
+      "rank": 3,
       "mentions": 3,
       "reddit_mentions": null,
       "review_delta": 1,
       "rating": 4.6,
+      "moved": 1
+    },
+    {
+      "name": "La Especial Bakery",
+      "aliases": [
+        "la especial bakery",
+        "la especial"
+      ],
+      "city": "McAllen",
+      "display_city": "McAllen",
+      "known_for": "The neighborhood panadería with soft conchas, fruit empanadas, and nostalgic marranitos",
+      "known_for_es": "La panadería del barrio con conchas suaves, empanadas de fruta y marranitos nostálgicos",
+      "places_query": "La Especial Bakery McAllen TX",
+      "photo": "la-especial-bakery.jpg",
+      "rank": 4,
+      "mentions": 2,
+      "reddit_mentions": null,
+      "review_delta": 0,
+      "rating": 4.8,
       "moved": -1
     },
     {
@@ -100,11 +100,11 @@
       "places_query": "La Mexicana Bakery Edinburg TX",
       "photo": "la-mexicana-bakery.jpg",
       "rank": 5,
-      "mentions": 2,
+      "mentions": 1,
       "reddit_mentions": null,
       "review_delta": 0,
       "rating": 4.7,
-      "moved": -3
+      "moved": 0
     },
     {
       "name": "Paris Bakery",
@@ -118,11 +118,11 @@
       "places_query": "Paris Bakery Mission TX",
       "photo": "paris-bakery.jpg",
       "rank": 6,
-      "mentions": 2,
+      "mentions": 1,
       "reddit_mentions": null,
-      "review_delta": 1,
+      "review_delta": 0,
       "rating": 4.3,
-      "moved": -1
+      "moved": 0
     }
   ]
 }

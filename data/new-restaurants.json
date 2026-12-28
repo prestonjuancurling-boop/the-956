@@ -11,7 +11,8 @@
       "status_es": "Ya abrió",
       "emoji": "☕",
       "blurb": "McAllen's newest bakery and coffee shop — \"Bakery, Coffee, Common\" — opened Dec. 20 at The House on Tamarack, 1100 W. Tamarack Ave., with sourdough cinnamon rolls and housemade syrups.",
-      "blurb_es": "La panadería y café más nueva de McAllen — \"Bakery, Coffee, Common\" — abrió el 20 de diciembre en The House on Tamarack, 1100 W. Tamarack Ave., con roles de canela de masa madre y jarabes caseros."
+      "blurb_es": "La panadería y café más nueva de McAllen — \"Bakery, Coffee, Common\" — abrió el 20 de diciembre en The House on Tamarack, 1100 W. Tamarack Ave., con roles de canela de masa madre y jarabes caseros.",
+      "photo": "something-beautiful.jpg"
     },
     {
       "name": "Las Almas Food Hall",
@@ -22,7 +23,8 @@
       "status_es": "Ya abrió",
       "emoji": "🍽️",
       "blurb": "Downtown Edinburg's food hall opened Dec. 1 at 225 E. Cano St. — local vendors like Tacos La Estrella and Midtown Ceviche, a coffee spot, a full-service bar, and UTRGV student art on the walls.",
-      "blurb_es": "El food hall del centro de Edinburg abrió el 1 de diciembre en 225 E. Cano St. — vendedores locales como Tacos La Estrella y Midtown Ceviche, café, barra completa y arte de estudiantes de UTRGV en las paredes."
+      "blurb_es": "El food hall del centro de Edinburg abrió el 1 de diciembre en 225 E. Cano St. — vendedores locales como Tacos La Estrella y Midtown Ceviche, café, barra completa y arte de estudiantes de UTRGV en las paredes.",
+      "photo": "las-almas-food-hall.jpg"
     },
     {
       "name": "Andy's Frozen Custard",
@@ -33,7 +35,8 @@
       "status_es": "Ya abrió",
       "emoji": "🍦",
       "blurb": "Andy's first Rio Grande Valley location opened Dec. 9 at 7713 N. 10th St. — custard made fresh every hour, drive-thru and patio. Grand opening Jan. 7 with two Valley-exclusive treats.",
-      "blurb_es": "La primera ubicación de Andy's en el Valle abrió el 9 de diciembre en 7713 N. 10th St. — custard fresco cada hora, drive-thru y patio. Gran inauguración el 7 de enero con dos sabores exclusivos del Valle."
+      "blurb_es": "La primera ubicación de Andy's en el Valle abrió el 9 de diciembre en 7713 N. 10th St. — custard fresco cada hora, drive-thru y patio. Gran inauguración el 7 de enero con dos sabores exclusivos del Valle.",
+      "photo": "andy-s-frozen-custard.jpg"
     },
     {
       "name": "Edith's Mexican Buffet",
@@ -44,7 +47,8 @@
       "status_es": "Ya abrió",
       "emoji": "🌮",
       "blurb": "A Valley favorite is back: Edith's reopened its McAllen location on Black Friday, Nov. 27, at 4809 W. Expressway 83. Come hungry.",
-      "blurb_es": "Un favorito del Valle está de vuelta: Edith's reabrió su local en McAllen el Black Friday, 27 de noviembre, en 4809 W. Expressway 83. Ven con hambre."
+      "blurb_es": "Un favorito del Valle está de vuelta: Edith's reabrió su local en McAllen el Black Friday, 27 de noviembre, en 4809 W. Expressway 83. Ven con hambre.",
+      "photo": "edith-s-mexican-buffet.jpg"
     },
     {
       "name": "Layne's Chicken Fingers",
@@ -55,7 +59,8 @@
       "status_es": "Ya abrió",
       "emoji": "🍗",
       "blurb": "Layne's first Valley location opened Nov. 14 at 1655 E. Ruben M. Torres Blvd. in Brownsville — hand-breaded tenders and Texas toast sandwiches, with 11 more Valley locations planned.",
-      "blurb_es": "La primera ubicación de Layne's en el Valle abrió el 14 de noviembre en 1655 E. Ruben M. Torres Blvd. en Brownsville — tenders empanizados a mano y sándwiches en Texas toast, con 11 locales más planeados en el Valle."
+      "blurb_es": "La primera ubicación de Layne's en el Valle abrió el 14 de noviembre en 1655 E. Ruben M. Torres Blvd. en Brownsville — tenders empanizados a mano y sándwiches en Texas toast, con 11 locales más planeados en el Valle.",
+      "photo": "layne-s-chicken-fingers.jpg"
     },
     {
       "name": "Good Company",
