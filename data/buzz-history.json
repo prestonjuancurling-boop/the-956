@@ -202,41 +202,5 @@
     "rating": 4.6,
     "ema": 11.295899404330703,
     "date": "2026-12-28"
-  },
-  "cat:La Mexicana Bakery": {
-    "reviewCount": 365,
-    "rating": 4.7,
-    "ema": 0.7972781877100591,
-    "date": "2026-12-28"
-  },
-  "cat:El Fenix Bakery": {
-    "reviewCount": 580,
-    "rating": 4.7,
-    "ema": 2.753010485606161,
-    "date": "2026-12-28"
-  },
-  "cat:Ayala's Bakery": {
-    "reviewCount": 611,
-    "rating": 4.6,
-    "ema": 2.9502557932331723,
-    "date": "2026-12-28"
-  },
-  "cat:Paris Bakery": {
-    "reviewCount": 553,
-    "rating": 4.3,
-    "ema": 0.9835040786355216,
-    "date": "2026-12-28"
-  },
-  "cat:La Reynera Bakery Express": {
-    "reviewCount": 506,
-    "rating": 4.4,
-    "ema": 884.0719079764727,
-    "date": "2026-12-28"
-  },
-  "cat:La Especial Bakery": {
-    "reviewCount": 830,
-    "rating": 4.8,
-    "ema": 1.5712300019077956,
-    "date": "2026-12-28"
   }
 }

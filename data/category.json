@@ -1,128 +1,84 @@
 {
   "comment": "The rotating monthly micro-ranking. Rotate the category on the 1st of each month: update month/title/note, swap in 5-6 real candidate spots (verified via local sources — never invented), reset status to 'measuring', set baseline_date to today, and prune stale cat: keys from buzz-history.json. compute-buzz.mjs scores candidates weekly with the same engine as the Power Rankings (history keys prefixed 'cat:'). LOCKED 12-MONTH CALENDAR (themes fixed, candidate spots researched fresh each rotation): Jul=raspas, Aug=breakfast tacos, Sep=barbacoa, Oct=pan dulce, Nov=menudo, Dec=tamales (publish before Christmas ordering), Jan=caldos, Feb=mariscos (Lent), Mar=fajitas, Apr=elotes & street corn, May=paletas & aguas frescas, Jun=homegrown burgers (no chains). High school football is a separate section, not a category.",
-  "month": "2026-10",
-  "title": "October: Best Pan Dulce 🥐",
-  "title_es": "Octubre: El mejor pan dulce 🥐",
-  "note": "Breakfast tacos start the day, but no Valley morning is complete without a concha and café — six panaderías baking the Valley's favorite sweet bread fresh every day.",
-  "note_es": "Los tacos de desayuno arrancan el día, pero ninguna mañana en el Valle está completa sin una concha y café — seis panaderías del Valle horneando el pan dulce favorito, fresco todos los días.",
+  "month": "2027-01",
+  "title": "January: Best Caldos 🍲",
+  "title_es": "Enero: Los mejores caldos 🍲",
+  "note": "New year, same Valley cold snap rules: when the norther hits, we find a caldo. Six spots serving caldo de res, tlalpeño and more — who makes the bowl worth driving for?",
+  "note_es": "Año nuevo, mismas reglas del Valle: cuando llega el norte, buscamos un caldo. Seis lugares con caldo de res, tlalpeño y más — ¿quién hace el plato que vale la manejada?",
   "measuring_note": "Tracking just started — the first ranking drops Monday. The contenders:",
   "measuring_note_es": "Apenas empezamos a medir — el primer ranking sale el lunes. Los contendientes:",
-  "status": "ranked",
-  "baseline_date": "2026-10-05",
+  "status": "measuring",
+  "baseline_date": "2027-01-01",
   "spots": [
     {
-      "name": "La Reynera Bakery Express",
+      "name": "International Coffee Shop",
       "aliases": [
-        "la reynera bakery express",
-        "la reynera"
-      ],
-      "city": "Pharr",
-      "display_city": "Pharr",
-      "known_for": "Concha bread and mini conchas keeping the Nolana Loop case full all day",
-      "known_for_es": "Pan de concha y mini conchas que mantienen la vitrina de Nolana Loop llena todo el día",
-      "places_query": "La Reynera Bakery Express Pharr TX",
-      "photo": "la-reynera-bakery-express.jpg",
-      "rank": 1,
-      "mentions": 884,
-      "reddit_mentions": null,
-      "review_delta": 499,
-      "rating": 4.4,
-      "moved": 0,
-      "streak_weeks": 7
-    },
-    {
-      "name": "El Fenix Bakery",
-      "aliases": [
-        "el fenix bakery",
-        "el fenix"
-      ],
-      "city": "Edinburg",
-      "display_city": "Edinburg",
-      "known_for": "Baking since 1947 — the glazed donuts and conchas Valley regulars drive hours for",
-      "known_for_es": "Horneando desde 1947 — las donas glaseadas y conchas por las que la gente maneja horas",
-      "places_query": "El Fenix Bakery Edinburg TX",
-      "photo": "el-fenix-bakery.jpg",
-      "rank": 2,
-      "mentions": 3,
-      "reddit_mentions": null,
-      "review_delta": 0,
-      "rating": 4.7,
-      "moved": 0
-    },
-    {
-      "name": "Ayala's Bakery",
-      "aliases": [
-        "ayala's bakery",
-        "ayalas bakery"
+        "international coffee shop"
       ],
       "city": "Brownsville",
       "display_city": "Brownsville",
-      "known_for": "Brownsville's go-to panadería — fresh bread, friendly staff, and a spotless case",
-      "known_for_es": "La panadería de cabecera de Brownsville — pan fresco, personal amable y vitrina impecable",
-      "places_query": "Ayala's Bakery Brownsville TX",
-      "photo": "ayala-s-bakery.jpg",
-      "rank": 3,
-      "mentions": 3,
-      "reddit_mentions": null,
-      "review_delta": 1,
-      "rating": 4.6,
-      "moved": 1
+      "known_for": "Old-school café caldo de res with handmade corn tortillas — regulars call it top-three in town",
+      "known_for_es": "Caldo de res de café de antes con tortillas de maíz hechas a mano — los clientes lo ponen entre los tres mejores",
+      "places_query": "International Coffee Shop Brownsville TX"
     },
     {
-      "name": "La Especial Bakery",
+      "name": "Cocinita Café",
       "aliases": [
-        "la especial bakery",
-        "la especial"
+        "cocinita café",
+        "cocinita cafe"
       ],
       "city": "McAllen",
       "display_city": "McAllen",
-      "known_for": "The neighborhood panadería with soft conchas, fruit empanadas, and nostalgic marranitos",
-      "known_for_es": "La panadería del barrio con conchas suaves, empanadas de fruta y marranitos nostálgicos",
-      "places_query": "La Especial Bakery McAllen TX",
-      "photo": "la-especial-bakery.jpg",
-      "rank": 4,
-      "mentions": 2,
-      "reddit_mentions": null,
-      "review_delta": 0,
-      "rating": 4.8,
-      "moved": -1
+      "known_for": "Cozy Hwy 83 café serving hearty caldo de res alongside café de olla and pozole verde",
+      "known_for_es": "Café acogedor en la Hwy 83 con caldo de res sustancioso, café de olla y pozole verde",
+      "places_query": "Cocinita Café McAllen TX"
     },
     {
-      "name": "La Mexicana Bakery",
+      "name": "Casa Del Taco",
       "aliases": [
-        "la mexicana bakery",
-        "la mexicana"
-      ],
-      "city": "Edinburg",
-      "display_city": "Edinburg",
-      "known_for": "Decades of fresh conchas, donuts, and breakfast tacos out of the same Edinburg oven",
-      "known_for_es": "Décadas de conchas, donas y tacos de desayuno frescos del mismo horno de Edinburg",
-      "places_query": "La Mexicana Bakery Edinburg TX",
-      "photo": "la-mexicana-bakery.jpg",
-      "rank": 5,
-      "mentions": 1,
-      "reddit_mentions": null,
-      "review_delta": 0,
-      "rating": 4.7,
-      "moved": 0
-    },
-    {
-      "name": "Paris Bakery",
-      "aliases": [
-        "paris bakery"
+        "casa del taco"
       ],
       "city": "Mission",
       "display_city": "Mission",
-      "known_for": "Mission's concha specialist — locals say theirs are simply the best",
-      "known_for_es": "El especialista en conchas de Mission — los locales dicen que son sencillamente las mejores",
-      "places_query": "Paris Bakery Mission TX",
-      "photo": "paris-bakery.jpg",
-      "rank": 6,
-      "mentions": 1,
-      "reddit_mentions": null,
-      "review_delta": 0,
-      "rating": 4.3,
-      "moved": 0
+      "known_for": "Family-owned since 1983 — caldo de res, caldo tlalpeño and caldo de marisco all on the menu",
+      "known_for_es": "Familiar desde 1983 — caldo de res, caldo tlalpeño y caldo de marisco en el menú",
+      "places_query": "Casa Del Taco Mission TX"
+    },
+    {
+      "name": "Rosita's Mexican Restaurant",
+      "aliases": [
+        "rosita's mexican restaurant",
+        "rositas pharr"
+      ],
+      "city": "Pharr",
+      "display_city": "Pharr",
+      "known_for": "Home-style Pharr lunch spot known for caldo tlalpeño and homemade flour tortillas",
+      "known_for_es": "Lugar casero en Pharr conocido por su caldo tlalpeño y tortillas de harina hechas en casa",
+      "places_query": "Rosita's Mexican Restaurant Pharr TX"
+    },
+    {
+      "name": "Indigo Casual Mexican Kitchen",
+      "aliases": [
+        "indigo casual mexican kitchen",
+        "indigo"
+      ],
+      "city": "Edinburg",
+      "display_city": "Edinburg",
+      "known_for": "Women-run Edinburg kitchen — Wednesday caldo de res is the hearty weekly special",
+      "known_for_es": "Cocina de Edinburg atendida por mujeres — el caldo de res de los miércoles es el especial de la semana",
+      "places_query": "Indigo Casual Mexican Kitchen Edinburg TX"
+    },
+    {
+      "name": "Pepe's Cafe",
+      "aliases": [
+        "pepe's cafe",
+        "pepes cafe weslaco"
+      ],
+      "city": "Weslaco",
+      "display_city": "Weslaco",
+      "known_for": "Weslaco breakfast-and-lunch café serving caldo de res and menudo",
+      "known_for_es": "Café de desayuno y comida en Weslaco con caldo de res y menudo",
+      "places_query": "Pepe's Cafe Weslaco TX"
     }
   ]
 }
